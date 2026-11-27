@@ -1,7 +1,5 @@
 # 👋 Olá, eu sou o Leandro dos Santos
 
-💻 **Analista de Suporte de TI | Desenvolvedor | Infraestrutura**
-
 Sou profissional de Tecnologia da Informação sempre focado em eficiência, organização e melhoria contínua.
 
 ---
